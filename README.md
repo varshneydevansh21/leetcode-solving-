@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0040-combination-sum-ii) |
 | [0045-jump-game-ii](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0045-jump-game-ii) |
 | [0048-rotate-image](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0048-rotate-image) |
+| [0051-n-queens](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0055-jump-game) |
@@ -428,6 +429,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0040-combination-sum-ii) |
+| [0051-n-queens](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0078-subsets) |
 | [0216-combination-sum-iii](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0216-combination-sum-iii) |
 ## Binary Indexed Tree
@@ -594,4 +596,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0703-kth-largest-element-in-a-stream) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
