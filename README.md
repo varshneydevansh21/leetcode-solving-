@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0493-reverse-pairs](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0493-reverse-pairs) |
 | [0503-next-greater-element-ii](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0503-next-greater-element-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0540-single-element-in-a-sorted-array) |
+| [0542-01-matrix](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0542-01-matrix) |
 | [0566-reshape-the-matrix](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0566-reshape-the-matrix) |
 | [0621-task-scheduler](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0621-task-scheduler) |
 | [0704-binary-search](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0704-binary-search) |
@@ -225,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0338-counting-bits) |
 | [0410-split-array-largest-sum](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0410-split-array-largest-sum) |
 | [0509-fibonacci-number](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0509-fibonacci-number) |
+| [0542-01-matrix](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0678-valid-parenthesis-string) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -368,6 +370,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0073-set-matrix-zeroes) |
+| [0542-01-matrix](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0542-01-matrix) |
 | [0566-reshape-the-matrix](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0566-reshape-the-matrix) |
 | [0733-flood-fill](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0994-rotting-oranges) |
@@ -587,6 +590,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0199-binary-tree-right-side-view) |
+| [0542-01-matrix](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0994-rotting-oranges) |
 | [1202-smallest-string-with-swaps](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1202-smallest-string-with-swaps) |
