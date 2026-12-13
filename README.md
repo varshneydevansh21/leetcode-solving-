@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0904-fruit-into-baskets) |
 | [0994-rotting-oranges](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1004-max-consecutive-ones-iii) |
+| [1020-number-of-enclaves](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1202-smallest-string-with-swaps) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1357-apply-discount-every-n-orders](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1357-apply-discount-every-n-orders) |
@@ -376,6 +377,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0566-reshape-the-matrix](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0566-reshape-the-matrix) |
 | [0733-flood-fill](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1020-number-of-enclaves) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 ## Design
 |  |
@@ -406,6 +408,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0130-surrounded-regions) |
+| [1020-number-of-enclaves](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1202-smallest-string-with-swaps) |
 ## Quicksort
 |  |
@@ -567,6 +570,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0543-diameter-of-binary-tree) |
 | [0733-flood-fill](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0733-flood-fill) |
+| [1020-number-of-enclaves](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1202-smallest-string-with-swaps) |
 ## Binary Tree
 |  |
@@ -598,6 +602,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0994-rotting-oranges) |
+| [1020-number-of-enclaves](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1202-smallest-string-with-swaps) |
 ## DP on Trees
 |  |
