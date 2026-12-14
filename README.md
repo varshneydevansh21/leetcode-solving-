@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0067-add-binary) |
+| [0126-word-ladder-ii](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0127-word-ladder) |
 | [0344-reverse-string](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0412-fizz-buzz) |
@@ -277,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0073-set-matrix-zeroes](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0073-set-matrix-zeroes) |
+| [0126-word-ladder-ii](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0141-linked-list-cycle) |
@@ -466,6 +468,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0078-subsets) |
+| [0126-word-ladder-ii](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0126-word-ladder-ii) |
 | [0216-combination-sum-iii](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0216-combination-sum-iii) |
 ## Binary Indexed Tree
 |  |
@@ -599,6 +602,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0126-word-ladder-ii](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0130-surrounded-regions) |
 | [0199-binary-tree-right-side-view](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0199-binary-tree-right-side-view) |
@@ -650,5 +654,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bidirectional Search
 |  |
 | ------- |
+| [0126-word-ladder-ii](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
