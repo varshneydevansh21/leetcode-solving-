@@ -415,6 +415,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0200-number-of-islands) |
+| [0785-is-graph-bipartite](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1202-smallest-string-with-swaps) |
 ## Quicksort
@@ -529,6 +530,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0785-is-graph-bipartite](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0785-is-graph-bipartite) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Heap (Priority Queue)
 |  |
@@ -579,6 +581,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0543-diameter-of-binary-tree) |
 | [0733-flood-fill](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0733-flood-fill) |
+| [0785-is-graph-bipartite](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1202-smallest-string-with-swaps) |
 ## Binary Tree
@@ -613,6 +616,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0733-flood-fill) |
+| [0785-is-graph-bipartite](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0785-is-graph-bipartite) |
 | [0994-rotting-oranges](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1202-smallest-string-with-swaps) |
@@ -661,4 +665,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0126-word-ladder-ii](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0127-word-ladder) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
