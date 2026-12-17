@@ -531,6 +531,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0207-course-schedule) |
+| [0210-course-schedule-ii](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0210-course-schedule-ii) |
 | [0785-is-graph-bipartite](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0785-is-graph-bipartite) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Heap (Priority Queue)
@@ -579,6 +580,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0207-course-schedule) |
+| [0210-course-schedule-ii](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0210-course-schedule-ii) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0543-diameter-of-binary-tree) |
@@ -617,6 +619,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0207-course-schedule) |
+| [0210-course-schedule-ii](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0210-course-schedule-ii) |
 | [0542-01-matrix](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0785-is-graph-bipartite) |
@@ -680,6 +683,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0207-course-schedule) |
+| [0210-course-schedule-ii](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0210-course-schedule-ii) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
