@@ -139,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1004-max-consecutive-ones-iii) |
 | [1020-number-of-enclaves](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1020-number-of-enclaves) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1202-smallest-string-with-swaps](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1202-smallest-string-with-swaps) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1357-apply-discount-every-n-orders](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1357-apply-discount-every-n-orders) |
@@ -384,6 +385,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1020-number-of-enclaves) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 ## Design
 |  |
@@ -628,6 +630,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0802-find-eventual-safe-states](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0802-find-eventual-safe-states) |
 | [0994-rotting-oranges](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1020-number-of-enclaves) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1202-smallest-string-with-swaps](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1202-smallest-string-with-swaps) |
 ## DP on Trees
 |  |
