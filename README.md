@@ -147,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1480-running-sum-of-1d-array) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1631-path-with-minimum-effort](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1631-path-with-minimum-effort) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2256-minimum-average-difference](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/2256-minimum-average-difference) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1004-max-consecutive-ones-iii) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
+| [1631-path-with-minimum-effort](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1631-path-with-minimum-effort) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -386,6 +388,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1631-path-with-minimum-effort](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1631-path-with-minimum-effort) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 ## Design
 |  |
@@ -420,6 +423,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0785-is-graph-bipartite) |
 | [1020-number-of-enclaves](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1202-smallest-string-with-swaps) |
+| [1631-path-with-minimum-effort](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1631-path-with-minimum-effort) |
 ## Quicksort
 |  |
 | ------- |
@@ -543,6 +547,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0215-kth-largest-element-in-an-array) |
 | [0621-task-scheduler](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0621-task-scheduler) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0703-kth-largest-element-in-a-stream) |
+| [1631-path-with-minimum-effort](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1631-path-with-minimum-effort) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
@@ -592,6 +597,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0802-find-eventual-safe-states](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0802-find-eventual-safe-states) |
 | [1020-number-of-enclaves](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1202-smallest-string-with-swaps) |
+| [1631-path-with-minimum-effort](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1631-path-with-minimum-effort) |
 ## Binary Tree
 |  |
 | ------- |
@@ -632,6 +638,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1020-number-of-enclaves](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1202-smallest-string-with-swaps](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1202-smallest-string-with-swaps) |
+| [1631-path-with-minimum-effort](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1631-path-with-minimum-effort) |
 ## DP on Trees
 |  |
 | ------- |
@@ -703,4 +710,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0802-find-eventual-safe-states) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [1631-path-with-minimum-effort](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1631-path-with-minimum-effort) |
 <!---LeetCode Topics End-->
