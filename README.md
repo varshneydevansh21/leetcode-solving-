@@ -236,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0509-fibonacci-number) |
 | [0542-01-matrix](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0678-valid-parenthesis-string) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -539,6 +540,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0210-course-schedule-ii) |
 | [0785-is-graph-bipartite](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0802-find-eventual-safe-states) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Heap (Priority Queue)
@@ -547,12 +549,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0215-kth-largest-element-in-an-array) |
 | [0621-task-scheduler](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0621-task-scheduler) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1631-path-with-minimum-effort](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1631-path-with-minimum-effort) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
 | ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0787-cheapest-flights-within-k-stops) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Tree
 |  |
@@ -594,6 +598,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0543-diameter-of-binary-tree) |
 | [0733-flood-fill](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0802-find-eventual-safe-states) |
 | [1020-number-of-enclaves](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1020-number-of-enclaves) |
 | [1202-smallest-string-with-swaps](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1202-smallest-string-with-swaps) |
@@ -633,6 +638,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0802-find-eventual-safe-states) |
 | [0994-rotting-oranges](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/1020-number-of-enclaves) |
