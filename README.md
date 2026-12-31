@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0283-move-zeroes) |
 | [0410-split-array-largest-sum](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0410-split-array-largest-sum) |
+| [0416-partition-equal-subset-sum](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0416-partition-equal-subset-sum) |
 | [0455-assign-cookies](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0485-max-consecutive-ones) |
 | [0493-reverse-pairs](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0493-reverse-pairs) |
@@ -248,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0213-house-robber-ii) |
 | [0338-counting-bits](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0338-counting-bits) |
 | [0410-split-array-largest-sum](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0410-split-array-largest-sum) |
+| [0416-partition-equal-subset-sum](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0416-partition-equal-subset-sum) |
 | [0509-fibonacci-number](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0509-fibonacci-number) |
 | [0542-01-matrix](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0542-01-matrix) |
 | [0678-valid-parenthesis-string](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0678-valid-parenthesis-string) |
@@ -769,4 +771,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0062-unique-paths) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0416-partition-equal-subset-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/varshneydevansh21/leetcode-solving-s/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
